@@ -1,7 +1,7 @@
 import fs from 'fs'
 import crypto from 'crypto'
 
-const BASE_URL = 'https://graduation-invitation-tieulong.vercel.app' // Thay domain của bạn
+const BASE_URL = 'https://graduation-invitation-huygian.vercel.app' // Thay domain của bạn
 const GUESTS_FILE = './src/guests.ts'
 const INPUT_FILE = './danh-sach.txt'
 const OUTPUT_MD = './DANH_SACH_LINK_MOI.md'
